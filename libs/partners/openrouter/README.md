@@ -15,6 +15,8 @@ uv add langchain-openrouter
 
 This package contains the LangChain integration with [OpenRouter](https://openrouter.ai/), a unified API for hundreds of AI models across many providers.
 
+Note on Retries & Idempotency: Setting max_retries=0 explicitly disables automatic retries across all providers (including OpenRouter), even on 5XX server errors, to prevent duplicate side effects on non-idempotent operations.
+
 ## 📖 Documentation
 
 For full documentation, see the [API reference](https://reference.langchain.com/python/integrations/langchain_openrouter/). For conceptual guides, tutorials, and examples on using these classes, see the [LangChain Docs](https://docs.langchain.com/oss/python/integrations/providers/openrouter).
